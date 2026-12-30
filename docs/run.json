@@ -1,0 +1,17 @@
+{
+  "generation_prompt": "Standalone modular stone arch gateway, two symmetric short sandstone square pillars, almost flat vertical outside faces, arched opening completely empty from front through back, central terracotta keystone and contrasting blue tiles, clean stylized desert ruins game asset designed for side by side repeating architecture. Smooth straight flat base, no door or wall, no terrain, no plants.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:15:26.595Z",
+      "finish_time": "2026-12-30T19:16:53.021Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 8000
+    }
+  ]
+}

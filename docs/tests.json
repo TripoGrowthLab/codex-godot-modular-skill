@@ -1,0 +1,73 @@
+{
+  "fitted": {
+    "clear_openings": 3,
+    "floor_error_m": 0.0,
+    "grid_gaps_m": [
+      0.0,
+      0.0
+    ],
+    "inset_hits": 6,
+    "inset_triangles": 24,
+    "ok": true,
+    "origins_m": [
+      -2.0,
+      0.0,
+      2.0
+    ],
+    "profile_gaps_m_at_0_5": [
+      0.0928154587745667,
+      0.0928154587745667
+    ],
+    "solid_posts": 6,
+    "textures": {
+      "ok": true,
+      "pbr_surfaces": 3,
+      "surfaces": 3
+    },
+    "triangles": 22392,
+    "uncovered_m_at_0_5": [
+      0.0,
+      0.0
+    ]
+  },
+  "control": {
+    "clear_openings": 3,
+    "floor_error_m": 0.0,
+    "grid_gaps_m": [
+      0.0,
+      0.180000066757202
+    ],
+    "inset_hits": 6,
+    "inset_triangles": 24,
+    "ok": false,
+    "origins_m": [
+      -2.0,
+      0.0,
+      2.1800000667572
+    ],
+    "profile_gaps_m_at_0_5": [
+      0.0928154587745667,
+      0.272815525531769
+    ],
+    "solid_posts": 6,
+    "textures": {
+      "ok": true,
+      "pbr_surfaces": 3,
+      "surfaces": 3
+    },
+    "triangles": 22392,
+    "uncovered_m_at_0_5": [
+      0.0,
+      0.155615448951721
+    ]
+  },
+  "missing_map_control": {
+    "ok": false,
+    "pbr_surfaces": 2,
+    "surfaces": 3
+  },
+  "fresh_process_reopen": true,
+  "res_scene_checked": true,
+  "overwrite_blocked": true,
+  "invalid_input_rejected": true
+}
