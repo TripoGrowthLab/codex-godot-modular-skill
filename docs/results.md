@@ -1,5 +1,13 @@
 # Save, reopen and measure
 
+**English** · [简体中文](results.zh.md)
+
+**Why is there daylight between two snapped arches?** The bases touch, but the posts are narrower. The right joint has a 92.82 mm gap at half a metre above the floor, even with zero gap between the bounding boxes.
+
+Press **G** to see the guides and **Space** to shift the right bay. Compare [the untrimmed joint](before-insets.png), [the fitted scene](clean.png) and [the shifted bay](problem.png). The center rays clear the doors in both placements. Inspect the joint at the actual height of the gap before changing a collider.
+
+## Measurements after reopening
+
 Godot 4.7.2 stable, macOS, Compatibility renderer. The sample was generated with Tripo Studio MCP from Codex. It was imported into a fresh project copy without the .godot cache. The checks ran both before and after a process restart. All lengths use Godot units treated as metres.
 
 | Check | Fitted | Right bay shifted |
